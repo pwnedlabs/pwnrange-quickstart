@@ -8,6 +8,8 @@ This repository shows how to drive PwnRange from an agent harness through its RE
 - OpenAPI spec: [app.pwnrange.com/api/v1/openapi.json](https://app.pwnrange.com/api/v1/openapi.json)
 - Product page: [pwnedlabs.io/pwnrange](https://pwnedlabs.io/pwnrange)
 - Walkthrough of a run, with screenshots: [PwnRange: a cyber range for evaluating and training AI security agents](https://pwnedlabs.io/blog/pwnrange-cyber-range-for-ai-security-agents)
+- Public benchmark run on PwnRange: [PwnBench](https://pwnedlabs.io/pwnbench), with its data at [pwnedlabs/pwnbench](https://github.com/pwnedlabs/pwnbench)
+- Detections for offensive AI agents, built from Pwned Labs' own runs on PwnRange: [PwnDetect](https://pwnedlabs.io/pwndetect)
 
 ## How PwnRange works
 
